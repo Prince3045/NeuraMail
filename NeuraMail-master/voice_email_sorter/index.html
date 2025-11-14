@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuraMail - A Machine Learning-Based Voice Assistant for Gmail Automation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-microphone-alt"></i>
+                <span>NeuraMail</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#features">ML Features</a></li>
+                <li><a href="#demo">Demo</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <i class="fas fa-microphone-alt"></i>
+                    NeuraMail
+                </h1>
+                <p class="hero-subtitle">AI-Powered Gmail Assistant with Speech & Machine Learning</p>
+                <p class="hero-description">
+                    Control your Gmail inbox using natural voice commands. 
+                    Powered by advanced ML models for speech recognition and intelligent email management.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#demo" class="btn btn-primary">
+                        <i class="fas fa-play"></i> Try Demo
+                    </a>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">
+                        <i class="fab fa-github"></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card">
+                    <div class="card-header">
+                        <span class="status-dot"></span>
+                        <span>Voice Email ML</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="command-line">
+                            <span class="prompt">$</span>
+                            <span class="command">show unread emails</span>
+                        </div>
+                        <div class="response">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Displaying 10 unread emails...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Voice Email ML</h2>
+            <p class="section-subtitle">
+                A revolutionary AI-powered application that transforms how you interact with your Gmail inbox
+            </p>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>Voice-Controlled Operations</h3>
+                    <p>Manage your Gmail inbox using natural voice commands. No typing required - just speak and let AI handle the rest.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>ML-Based Intent Detection</h3>
+                    <p>Advanced machine learning models understand your commands and extract intent, labels, and actions automatically.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-sort"></i>
+                    </div>
+                    <h3>Smart Email Sorting</h3>
+                    <p>Intelligent categorization and prioritization of emails based on content, sender, and user behavior patterns.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure OAuth Integration</h3>
+                    <p>Safe and secure Google OAuth 2.0 authentication. Your credentials are never stored or shared.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Three simple steps to transform your email management</p>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <h3>Voice Input</h3>
+                    <p>Speak your command naturally. The Speech Recognition model converts your speech to text using deep learning algorithms.</p>
+                    <div class="step-example">
+                        <span class="example-label">Example:</span>
+                        <span class="example-text">"Show unread emails"</span>
+                    </div>
+                </div>
+                <div class="step-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>NLP Engine</h3>
+                    <p>Natural Language Processing detects user intent and extracts keywords. ML models classify the command and identify actions.</p>
+                    <div class="step-example">
+                        <span class="example-label">Detected:</span>
+                        <span class="example-text">Intent: SHOW | Label: UNREAD</span>
+                    </div>
+                </div>
+                <div class="step-connector">
+                    <i class="fas fa-arrow-right"></i>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Gmail API</h3>
+                    <p>Securely executes the command using Gmail API. Performs operations like listing, deleting, starring, or composing emails.</p>
+                    <div class="step-example">
+                        <span class="example-label">Result:</span>
+                        <span class="example-text">10 unread emails displayed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ML Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Machine Learning Features</h2>
+            <p class="section-subtitle">Advanced AI capabilities powering intelligent email management</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-waveform-lines"></i>
+                    </div>
+                    <h3>Speech-to-Text</h3>
+                    <p>Deep Learning models (RNNs, CNNs, Transformers) trained on millions of voice samples convert speech to accurate text.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Deep Learning</span>
+                        <span class="tech-tag">Neural Networks</span>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Intent Classification</h3>
+                    <p>NLP models classify user commands into actions (show, delete, compose, star) with high accuracy using ML algorithms.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">NLP</span>
+                        <span class="tech-tag">Classification</span>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Smart Categorization</h3>
+                    <p>Learns user behavior patterns to automatically prioritize and categorize emails based on ML-driven insights.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Supervised Learning</span>
+                        <span class="tech-tag">Pattern Recognition</span>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Future Upgrades</h3>
+                    <p>Planned features: Email summarization, sentiment analysis, and auto-reply generation using transformer models.</p>
+                    <div class="feature-tech">
+                        <span class="tech-tag">Transformers</span>
+                        <span class="tech-tag">LLM Integration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <h2 class="section-title">Live Demo</h2>
+            <p class="section-subtitle">See Voice Email ML in action</p>
+            <div class="demo-container">
+                <!-- Quick Command Panel -->
+                <div class="quick-commands-panel">
+                    <h3><i class="fas fa-bolt"></i> Quick Commands</h3>
+                    <div class="commands-grid" id="quick-commands">
+                        <button class="quick-cmd-btn" onclick="executeQuickCommand('show unread emails')">
+                            <i class="fas fa-envelope-open"></i> Show Unread
+                        </button>
+                        <button class="quick-cmd-btn" onclick="executeQuickCommand('show important emails')">
+                            <i class="fas fa-star"></i> Show Important
+                        </button>
+                        <button class="quick-cmd-btn" onclick="executeQuickCommand('show promotional emails')">
+                            <i class="fas fa-tag"></i> Show Promotions
+                        </button>
+                        <!-- <button class="quick-cmd-btn" onclick="executeQuickCommand('show starred emails')">
+                            <i class="fas fa-bookmark"></i> Show Starred
+                        </button> -->
+                        <button class="quick-cmd-btn danger" onclick="executeQuickCommand('delete promotional mails')">
+                            <i class="fas fa-trash"></i> Delete Promotions
+                        </button>
+                        <!-- <button class="quick-cmd-btn" onclick="executeQuickCommand('star important mails')">
+                            <i class="fas fa-star"></i> Star Important
+                        </button> -->
+                    </div>
+                </div>
+
+                <!-- Terminal Section -->
+                <div class="demo-terminal">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="btn-close"></span>
+                            <span class="btn-minimize"></span>
+                            <span class="btn-maximize"></span>
+                        </div>
+                        <div class="terminal-title">
+                            <i class="fas fa-terminal"></i>
+                            NeuraMail Terminal
+                            <span class="connection-status" id="connection-status">
+                                <i class="fas fa-circle"></i> <span id="status-text">Checking...</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="terminal-body" id="terminal-output">
+                        <div class="terminal-line">
+                            <span class="prompt">$</span>
+                            <span class="command">python app.py</span>
+                        </div>
+                        <div class="terminal-line info">
+                            🔄 Waiting for backend connection...
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Control Buttons -->
+                <div class="demo-controls">
+                    <button class="demo-btn primary" onclick="initializeConnection()">
+                        <i class="fas fa-plug"></i> Connect
+                    </button>
+                    <button class="demo-btn" onclick="runDemo()">
+                        <i class="fas fa-play"></i> Run Demo
+                    </button>
+                    <button class="demo-btn" id="voice-btn" onclick="toggleVoiceRecognition()">
+                        <i class="fas fa-microphone"></i> <span id="voice-btn-text">Voice</span>
+                    </button>
+                    <button class="demo-btn secondary" onclick="clearTerminal()">
+                        <i class="fas fa-eraser"></i> Clear
+                    </button>
+                    <button class="demo-btn secondary" onclick="resetDemo()">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Footer Section -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NeuraMail</h3>
+                    <p>AI-Powered Gmail Assistant</p>
+                    <p>Transforming email management with Machine Learning</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Developer</h3>
+                    <p><strong>BackBencher squad</strong></p>
+                    <p>Students | ML Enthusiast</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:prathmesh321vns@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Voice Email ML. Built with ❤️ using AI & Machine Learning</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
